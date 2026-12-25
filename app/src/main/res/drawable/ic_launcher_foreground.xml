@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle outer glow -->
+    <path
+        android:fillColor="#227C73FF"
+        android:pathData="M54,54m-31,0a31,31 0,1 1,62 0a31,31 0,1 1,-62 0" />
+    <!-- Cork stopper -->
+    <path
+        android:fillColor="#D9A87A"
+        android:pathData="M45,23h18c1.1,0 2,0.9 2,2v5.5h-22v-5.5c0,-1.1 0.9,-2 2,-2z" />
+    <path
+        android:fillColor="#B98253"
+        android:pathData="M43,27.5h22v3h-22z" />
+    <!-- Glass bottle outer rim & body -->
+    <path
+        android:fillColor="#DCE6FF"
+        android:fillAlpha="0.20"
+        android:pathData="M39,30h30c1.4,0 2.5,1.1 2.5,2.5c0,1.1 -0.7,2 -1.7,2.4l-1.3,0.5v32.6c0,8.8 -6.5,15.5 -14.5,15.5s-14.5,-6.7 -14.5,-15.5v-32.6l-1.3,-0.5c-1,-0.4 -1.7,-1.3 -1.7,-2.4c0,-1.4 1.1,-2.5 2.5,-2.5z" />
+    <!-- Liquid Layer 1 (Bottom - Cobalt) -->
+    <path
+        android:fillColor="#3A86FF"
+        android:pathData="M42.5,64h23v4c0,6.6 -4.9,12.2 -11.5,12.2s-11.5,-5.6 -11.5,-12.2v-4z" />
+    <!-- Liquid Layer 2 (Middle - Emerald) -->
+    <path
+        android:fillColor="#22C997"
+        android:pathData="M42.5,52h23v12.5h-23z" />
+    <!-- Liquid Layer 3 (Top - Coral/Amber) -->
+    <path
+        android:fillColor="#FF7A59"
+        android:pathData="M42.5,41.5h23v11h-23z" />
+    <!-- Liquid Top Meniscus highlight -->
+    <path
+        android:fillColor="#FFC42E"
+        android:fillAlpha="0.7"
+        android:pathData="M42.5,41.5h23v2.4h-23z" />
+    <!-- Glass bottle crisp rim stroke -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E8EEFF"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M39,30.5h30c1.1,0 2,0.9 2,2c0,0.9 -0.6,1.6 -1.4,1.9l-1.1,0.4v33.2c0,8.4 -6.3,15 -14.5,15s-14.5,-6.6 -14.5,-15v-33.2l-1.1,-0.4c-0.8,-0.3 -1.4,-1 -1.4,-1.9c0,-1.1 0.9,-2 2,-2z" />
+    <!-- Vertical specular glass highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.65"
+        android:pathData="M44.5,38.5h3v27c0,3.2 1,5.6 2.8,7.3l-1.7,1.8c-2.6,-2.2 -4.1,-5.4 -4.1,-9.1v-27z" />
+    <!-- Floating sparkle droplet -->
+    <path
+        android:fillColor="#7FF4FF"
+        android:pathData="M71.5,24.5l1.6,3.4l3.4,1.6l-3.4,1.6l-1.6,3.4l-1.6,-3.4l-3.4,-1.6l3.4,-1.6z" />
+</vector>

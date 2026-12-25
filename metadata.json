@@ -1,0 +1,6 @@
+{
+  "name": "Pourly",
+  "description": "Precision water-sorting logic puzzle with deterministic extreme levels, laminar pouring physics, procedural audio, and offline-first progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
